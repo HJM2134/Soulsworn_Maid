@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:trial_vigil",
+  "display": {
+    "icon": {
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.trials_all.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.trials_all.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

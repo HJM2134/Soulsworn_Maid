@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "contract_spirit:soul_sheath_gold"
+    },
+    {
+      "item": "contract_spirit:soul_blade_core"
+    },
+    {
+      "item": "contract_spirit:soul_blade_core"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "slashblade:proudsoul_sphere"
+    }
+  ],
+  "result": {
+    "item": "contract_spirit:soul_sheath_radiant",
+    "count": 1
+  }
+}

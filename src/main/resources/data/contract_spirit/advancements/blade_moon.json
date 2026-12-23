@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:blade_guide",
+  "display": {
+    "icon": {
+      "item": "contract_spirit:moon_bloom"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.blade_moon.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.blade_moon.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  }
+}

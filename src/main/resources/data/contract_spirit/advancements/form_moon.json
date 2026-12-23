@@ -1,0 +1,23 @@
+{
+  "parent": "contract_spirit:spirit_3",
+  "display": {
+    "icon": {
+      "item": "minecraft:phantom_membrane"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.form_moon.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.form_moon.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

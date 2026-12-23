@@ -1,0 +1,37 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "contract_spirit:moon_blade",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "contract_spirit:guide_blade",
+        "kill": 10,
+        "refine": 2
+      }
+    },
+    "M": {
+      "item": "contract_spirit:moon_bloom"
+    },
+    "P": {
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "C": {
+      "item": "contract_spirit:spirit_ember"
+    },
+    "E": {
+      "item": "slashblade:proudsoul_crystal"
+    }
+  },
+  "pattern": [
+    "MPM",
+    "CBC",
+    "PEP"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

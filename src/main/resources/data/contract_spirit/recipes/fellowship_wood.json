@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:oak_log"
+    },
+    {
+      "item": "minecraft:oak_log"
+    },
+    {
+      "item": "contract_spirit:spirit_resin"
+    }
+  ],
+  "result": {
+    "item": "contract_spirit:fellowship_wood",
+    "count": 2
+  }
+}

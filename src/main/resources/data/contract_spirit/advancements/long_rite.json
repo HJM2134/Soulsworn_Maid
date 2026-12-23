@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "minecraft:clock"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.long_rite.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.long_rite.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "contract_spirit:spirit_2",
+  "rewards": {
+    "experience": 30
+  }
+}

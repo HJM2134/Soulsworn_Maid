@@ -1,0 +1,28 @@
+{
+  "enchantments": [
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 1
+    },
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 2
+    }
+  ],
+  "item": "slashblade:slashblade",
+  "name": "contract_spirit:twin_blade",
+  "properties": {
+    "attack_base": 4.5,
+    "max_damage": 130,
+    "slash_art": "slashblade:wave_edge",
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "contract_spirit:model/named/twin.obj",
+    "texture": "contract_spirit:model/named/twin.png",
+    "summon_sword_color": 11010048
+  }
+}

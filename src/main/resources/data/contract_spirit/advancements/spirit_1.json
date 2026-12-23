@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:scrolls",
+  "display": {
+    "icon": {
+      "item": "contract_spirit:soul_blade_core"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.spirit_1.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.spirit_1.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 30
+  }
+}

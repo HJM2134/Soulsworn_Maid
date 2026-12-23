@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "minecraft:pink_tulip"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.maid_manifest.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.maid_manifest.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "contract_spirit:spirit_3",
+  "rewards": {
+    "experience": 30
+  }
+}

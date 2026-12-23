@@ -1,0 +1,26 @@
+{
+ "parent": "contract_spirit:spirit_2",
+ "criteria": {
+  "unlocked": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "item": "contract_spirit:soul_sheath_radiant"
+  },
+  "title": {
+   "translate": "advancements.contract_spirit.twin_blade.title"
+  },
+  "description": {
+   "translate": "advancements.contract_spirit.twin_blade.description"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "rewards": {
+  "experience": 50
+ }
+}

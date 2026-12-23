@@ -1,0 +1,37 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "contract_spirit:twin_blade",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "item": "contract_spirit:soul_sheath_gold"
+    },
+    "P": {
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "T": {
+      "item": "contract_spirit:soul_blade_core"
+    },
+    "C": {
+      "item": "contract_spirit:spirit_ember"
+    },
+    "B": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "contract_spirit:moon_blade",
+        "kill": 15,
+        "refine": 3
+      }
+    }
+  },
+  "pattern": [
+    "SPS",
+    "TBT",
+    "TCT"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

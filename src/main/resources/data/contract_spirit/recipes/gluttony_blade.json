@@ -1,0 +1,40 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "contract_spirit:gluttony_blade",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "minecraft:cake"
+    },
+    "C": {
+      "item": "minecraft:golden_apple"
+    },
+    "D": {
+      "item": "minecraft:cooked_beef"
+    },
+    "B": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "contract_spirit:guide_blade",
+        "kill": 20,
+        "refine": 3
+      }
+    },
+    "E": {
+      "item": "contract_spirit:spirit_ember"
+    },
+    "F": {
+      "item": "contract_spirit:soul_blade_core"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "DBD",
+    "EFE"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

@@ -2,3 +2,5 @@ build/
 .gradle/
 run/
 out/
+.idea/
+*.iml

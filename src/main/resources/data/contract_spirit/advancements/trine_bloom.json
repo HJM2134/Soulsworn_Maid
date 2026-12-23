@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "obtained": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "contract_spirit:trine_bloom"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "contract_spirit:trine_bloom"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.trine_bloom.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.trine_bloom.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "contract_spirit:blade_trine",
+  "rewards": {
+    "experience": 40
+  }
+}

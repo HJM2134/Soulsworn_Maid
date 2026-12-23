@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "contract_spirit:spirit_ember"
+    }
+  ],
+  "result": {
+    "item": "contract_spirit:grudge_sand",
+    "count": 1
+  }
+}

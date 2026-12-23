@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "contract_spirit:spirit_ember"
+    }
+  ],
+  "result": {
+    "item": "contract_spirit:corroded_iron",
+    "count": 1
+  }
+}

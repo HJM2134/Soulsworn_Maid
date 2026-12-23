@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:spirit_1",
+  "display": {
+    "icon": {
+      "item": "minecraft:clock"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.trial_moon.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.trial_moon.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 15
+  }
+}

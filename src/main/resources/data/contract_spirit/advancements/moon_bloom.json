@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "obtained": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "contract_spirit:moon_bloom"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "contract_spirit:moon_bloom"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.moon_bloom.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.moon_bloom.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "contract_spirit:blade_moon",
+  "rewards": {
+    "experience": 20
+  }
+}

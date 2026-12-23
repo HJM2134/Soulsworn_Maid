@@ -1,0 +1,33 @@
+{
+  "type": "touhou_little_maid:altar_crafting",
+  "output": {
+    "type": "minecraft:item",
+    "nbt": {
+      "Item": {
+        "id": "contract_spirit:trine_bloom",
+        "Count": 1
+      }
+    }
+  },
+  "power": 0.2,
+  "ingredients": [
+    {
+      "item": "slashblade:proudsoul_sphere"
+    },
+    {
+      "item": "slashblade:proudsoul_sphere"
+    },
+    {
+      "item": "contract_spirit:moon_bloom"
+    },
+    {
+      "item": "contract_spirit:spirit_ember"
+    },
+    {
+      "item": "contract_spirit:spirit_ember"
+    },
+    {
+      "item": "minecraft:diamond"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "contract_spirit:guide_blade",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade_wood"
+    },
+    "E": {
+      "item": "contract_spirit:spirit_ember"
+    },
+    "P": {
+      "item": "slashblade:proudsoul_crystal"
+    },
+    "G": {
+      "item": "slashblade:proudsoul"
+    },
+    "C": {
+      "item": "minecraft:book"
+    }
+  },
+  "pattern": [
+    "EPE",
+    "GBG",
+    "PCP"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

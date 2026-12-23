@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:prismarine_crystals"
+    },
+    {
+      "item": "minecraft:prismarine_crystals"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "item": "contract_spirit:spirit_ember"
+    }
+  ],
+  "result": {
+    "item": "contract_spirit:tear_crystal",
+    "count": 1
+  }
+}

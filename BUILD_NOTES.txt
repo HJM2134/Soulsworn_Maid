@@ -1,0 +1,10 @@
+Soulsworn Maid 1.35.0 源码包
+====================
+内容：build.gradle、gradle.properties、settings.gradle、LICENSE、README.md、src/main/java、src/main/resources、libs/（3 个前置依赖 jar 已包含）
+  libs/typetools-0.6.3.jar
+  libs/SlashBladeResharped-1.20.1-1.9.65.jar
+  libs/mergetool-1.1.5-api.jar
+构建：用 JDK 17 + Gradle 8.8（离线也可）在本目录根执行
+  gradle --offline --console=plain build
+产物在 build/libs/ 下；Minecraft 1.20.1 / Forge 47.4.10。
+说明：源码基线为 Soulsworn_Maid-1.33.3-r11.jar 反编译后重建并修订的工程。

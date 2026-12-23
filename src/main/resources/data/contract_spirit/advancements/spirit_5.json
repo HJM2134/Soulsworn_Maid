@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:spirit_4",
+  "display": {
+    "icon": {
+      "item": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.spirit_5.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.spirit_5.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 100
+  }
+}

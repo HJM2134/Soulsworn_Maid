@@ -1,0 +1,57 @@
+{
+  "union_start": {
+    "category": "player",
+    "subtitle": "subtitles.contract_spirit.union_start",
+    "sounds": ["contract_spirit:union_start"]
+  },
+  "union_heartbeat": {
+    "category": "player",
+    "subtitle": "subtitles.contract_spirit.union_heartbeat",
+    "sounds": ["contract_spirit:union_heartbeat"]
+  },
+  "union_end": {
+    "category": "player",
+    "subtitle": "subtitles.contract_spirit.union_end",
+    "sounds": ["contract_spirit:union_end"]
+  },
+  "ambient_hum": {
+    "category": "ambient",
+    "subtitle": "subtitles.contract_spirit.ambient_hum",
+    "sounds": ["contract_spirit:ambient_hum"]
+  },
+  "blade_draw": {
+    "category": "player",
+    "subtitle": "subtitles.contract_spirit.blade_draw",
+    "sounds": ["contract_spirit:blade_draw"]
+  },
+  "liberation_rise": {
+    "category": "player",
+    "subtitle": "subtitles.contract_spirit.liberation_rise",
+    "sounds": ["contract_spirit:liberation_rise"]
+  },
+  "imprint_chime": {
+    "category": "player",
+    "subtitle": "subtitles.contract_spirit.imprint_chime",
+    "sounds": ["contract_spirit:imprint_chime"]
+  },
+  "guardian_guard": {
+    "category": "player",
+    "subtitle": "subtitles.contract_spirit.guardian_guard",
+    "sounds": ["contract_spirit:guardian_guard"]
+  },
+  "form_blade": {
+    "category": "player",
+    "subtitle": "subtitles.contract_spirit.form_blade",
+    "sounds": ["contract_spirit:form_blade"]
+  },
+  "form_moon": {
+    "category": "player",
+    "subtitle": "subtitles.contract_spirit.form_moon",
+    "sounds": ["contract_spirit:form_moon"]
+  },
+  "form_soul": {
+    "category": "player",
+    "subtitle": "subtitles.contract_spirit.form_soul",
+    "sounds": ["contract_spirit:form_soul"]
+  }
+}

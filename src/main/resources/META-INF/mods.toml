@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="contract_spirit"
+version="${file.jarVersion}"
+displayName="魂誓女仆"
+displayTest="MATCH_VERSION"
+authors="土豆Q"
+description='''
+魂誓女仆（Soulsworn Maid）· 1.33.3
+
+AI 声明：本模组的代码、文本与设计实现由 AI（DeepSeek）编写，使用者仅提出需求、安排构建与测试。
+
+一个围绕「拔刀剑·重锋」与「车万女仆」的刀灵模组：把女仆收进刀中，让刀灵随七情（思念/爱/执念/忠诚/恨/惧/喜）成长、觉醒、极化，成为 不渝/恋心/归忆/惧服/惊惶/执妄/欣荣/双子/贪食/疯刀/亡怨 诸刀型之一，或献出一切铸成至臻刀。
+
+自带刀魂核心、魂锻台、全部合成/祭坛配方、刀灵名刃与模型，只需「拔刀剑·重锋」与「车万女仆」两个前置。
+'''
+
+[[dependencies.contract_spirit]]
+modId="slashblade"
+mandatory=true
+versionRange="[1.9.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.contract_spirit]]
+modId="touhou_little_maid"
+mandatory=true
+versionRange="[1.5.3,)"
+ordering="AFTER"
+side="BOTH"

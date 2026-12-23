@@ -1,0 +1,36 @@
+{
+  "enchantments": [
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 3
+    },
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 3
+    },
+    {
+      "id": "minecraft:smite",
+      "lvl": 2
+    },
+    {
+      "id": "minecraft:fire_aspect",
+      "lvl": 1
+    }
+  ],
+  "item": "slashblade:slashblade",
+  "name": "contract_spirit:trine_blade",
+  "properties": {
+    "attack_base": 6.0,
+    "max_damage": 190,
+    "slash_art": "slashblade:wave_edge",
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "contract_spirit:model/named/trine.obj",
+    "texture": "contract_spirit:model/named/trine.png",
+    "summon_sword_color": 11468799
+  }
+}

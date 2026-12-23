@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:blood_altar",
+  "display": {
+    "icon": {
+      "item": "contract_spirit:soul_blade_core"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.spirit_2.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.spirit_2.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

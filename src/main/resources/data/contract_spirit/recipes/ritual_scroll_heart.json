@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "result": {
+    "item": "contract_spirit:ritual_scroll_heart",
+    "count": 1
+  }
+}

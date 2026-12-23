@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "W W",
+    "WWW"
+  ],
+  "key": {
+    "S": {
+      "item": "contract_spirit:soul_silk"
+    },
+    "W": {
+      "item": "minecraft:spruce_planks"
+    }
+  },
+  "result": {
+    "item": "contract_spirit:spirit_lectern"
+  }
+}

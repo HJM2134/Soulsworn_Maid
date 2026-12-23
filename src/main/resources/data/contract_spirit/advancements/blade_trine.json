@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:blade_oath",
+  "display": {
+    "icon": {
+      "item": "contract_spirit:trine_bloom"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.blade_trine.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.blade_trine.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

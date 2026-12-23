@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:long_rite",
+  "display": {
+    "icon": {
+      "item": "contract_spirit:moon_bloom"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.spirit_3.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.spirit_3.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

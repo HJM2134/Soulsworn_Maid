@@ -1,0 +1,37 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "contract_spirit:trine_blade",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "contract_spirit:oath_blade",
+        "kill": 30,
+        "refine": 5
+      }
+    },
+    "T": {
+      "item": "contract_spirit:trine_bloom"
+    },
+    "S": {
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "C": {
+      "item": "contract_spirit:spirit_ember"
+    },
+    "E": {
+      "item": "minecraft:crying_obsidian"
+    }
+  },
+  "pattern": [
+    "TST",
+    "CBC",
+    "SES"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

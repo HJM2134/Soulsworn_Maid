@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "contract_spirit:spirit_ember"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.root.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "background": "contract_spirit:textures/gui/advancements/backgrounds/spirit.png",
+    "hidden": false
+  },
+  "criteria": {
+    "item_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "contract_spirit:spirit_ember"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

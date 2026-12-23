@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "item": "contract_spirit:spirit_resin"
+    }
+  ],
+  "result": {
+    "item": "contract_spirit:frost_essence",
+    "count": 1
+  }
+}

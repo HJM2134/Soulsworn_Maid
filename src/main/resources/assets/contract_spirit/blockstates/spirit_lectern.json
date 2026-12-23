@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,book=true": {
+      "model": "contract_spirit:block/spirit_lectern_book",
+      "y": 0
+    },
+    "facing=east,book=true": {
+      "model": "contract_spirit:block/spirit_lectern_book",
+      "y": 90
+    },
+    "facing=south,book=true": {
+      "model": "contract_spirit:block/spirit_lectern_book",
+      "y": 180
+    },
+    "facing=west,book=true": {
+      "model": "contract_spirit:block/spirit_lectern_book",
+      "y": 270
+    },
+    "facing=north,book=false": {
+      "model": "contract_spirit:block/spirit_lectern",
+      "y": 0
+    },
+    "facing=east,book=false": {
+      "model": "contract_spirit:block/spirit_lectern",
+      "y": 90
+    },
+    "facing=south,book=false": {
+      "model": "contract_spirit:block/spirit_lectern",
+      "y": 180
+    },
+    "facing=west,book=false": {
+      "model": "contract_spirit:block/spirit_lectern",
+      "y": 270
+    }
+  }
+}

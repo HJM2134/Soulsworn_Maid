@@ -1,0 +1,26 @@
+{
+ "parent": "contract_spirit:spirit_5",
+ "criteria": {
+  "unlocked": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "item": "contract_spirit:love_token"
+  },
+  "title": {
+   "translate": "advancements.contract_spirit.love_token.title"
+  },
+  "description": {
+   "translate": "advancements.contract_spirit.love_token.description"
+  },
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "rewards": {
+  "experience": 80
+ }
+}

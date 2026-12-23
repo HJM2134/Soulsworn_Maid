@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:trial_moon",
+  "display": {
+    "icon": {
+      "item": "minecraft:soul_sand"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.trial_soothe.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.trial_soothe.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 15
+  }
+}

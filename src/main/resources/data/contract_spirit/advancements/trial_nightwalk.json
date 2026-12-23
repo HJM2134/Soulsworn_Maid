@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:trial_thunder",
+  "display": {
+    "icon": {
+      "item": "minecraft:sugar"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.trial_nightwalk.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.trial_nightwalk.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 15
+  }
+}

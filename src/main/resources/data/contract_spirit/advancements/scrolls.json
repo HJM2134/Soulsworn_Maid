@@ -1,0 +1,59 @@
+{
+  "parent": "contract_spirit:root",
+  "display": {
+    "icon": {
+      "item": "contract_spirit:ritual_scroll_oath"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.scrolls.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.scrolls.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "item_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "contract_spirit:ritual_scroll_soul"
+            ]
+          }
+        ]
+      }
+    },
+    "item_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "contract_spirit:ritual_scroll_heart"
+            ]
+          }
+        ]
+      }
+    },
+    "item_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "contract_spirit:ritual_scroll_oath"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 20
+  }
+}

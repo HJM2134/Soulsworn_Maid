@@ -1,0 +1,32 @@
+{
+  "enchantments": [
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 2
+    },
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 2
+    },
+    {
+      "id": "minecraft:smite",
+      "lvl": 1
+    }
+  ],
+  "item": "slashblade:slashblade",
+  "name": "contract_spirit:moon_blade",
+  "properties": {
+    "attack_base": 3.5,
+    "max_damage": 120,
+    "slash_art": "slashblade:wave_edge",
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "contract_spirit:model/named/moon.obj",
+    "texture": "contract_spirit:model/named/moon.png",
+    "summon_sword_color": 12566783
+  }
+}

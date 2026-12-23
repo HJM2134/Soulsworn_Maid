@@ -1,0 +1,26 @@
+{
+  "parent": "contract_spirit:spirit_2",
+  "display": {
+    "icon": {
+      "item": "minecraft:beacon"
+    },
+    "title": {
+      "translate": "advancements.contract_spirit.liberation.title"
+    },
+    "description": {
+      "translate": "advancements.contract_spirit.liberation.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 35
+  }
+}
